@@ -40,8 +40,8 @@ Keyword: "software engineer" → Tab 5 (Page 1) + Tab 6 (Page 2)
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/lordzohar/Naukri-autoapply-bot.git
-cd Naukri-autoapply-bot
+[https://github.com/sau99veer/Naukri_Job_Apply_Automation.git]
+cd Naukri_Job_Apply_Automation
 ```
 
 ### 2. Install dependencies
@@ -152,4 +152,4 @@ Naukri-autoapply-bot/
 
 ## 🔗 Original Repository
 
-[github.com/lordzohar/Naukri-autoapply-bot](https://github.com/lordzohar/Naukri-autoapply-bot)
+[https://github.com/sau99veer/Naukri_Job_Apply_Automation](https://github.com/sau99veer/Naukri_Job_Apply_Automation.git)
